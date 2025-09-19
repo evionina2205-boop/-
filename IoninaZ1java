@@ -1,0 +1,37 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);        
+        // Ввод двух чисел a и b
+        System.out.print("Введите первое число a: ");
+        int a = scanner.nextInt();
+        
+        System.out.print("Введите второе число b: ");
+        int b = scanner.nextInt();
+        
+        // Операции над числами
+        compareNumbers(a, b);      // сравнение чисел
+        performOperations(a, b);   // арифметические операции
+    }    
+    private static void compareNumbers(int a, int b) {
+        if (a > b)
+            System.out.println("a > b");
+        else if (a < b)
+            System.out.println("a < b");
+        else
+            System.out.println("a = b");
+    }    
+    private static void performOperations(int a, int b) {
+        // Арифметические операции
+        System.out.println("Сумма: " + (a + b));
+        System.out.println("Разность: " + (a - b));
+        System.out.println("Произведение: " + (a * b));
+        
+        // Проверяем деление на ноль
+        if (b != 0)
+            System.out.println("Частное: " + ((double)a / b)); // выводим вещественное значение частного
+        else
+            System.out.println("Деление на ноль невозможно!");
+    }
+}
